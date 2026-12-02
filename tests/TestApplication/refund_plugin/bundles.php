@@ -8,5 +8,7 @@ declare(strict_types=1);
 return [
     Unicorncrew\SyliusComgatePlugin\UnicorncrewSyliusComgatePlugin::class => ['all' => true],
     Knp\Bundle\SnappyBundle\KnpSnappyBundle::class => ['all' => true],
+    // sylius/test-application >= 2.3 no longer registers it, but sylius/refund-plugin still configures knp_gaufrette.
+    Knp\Bundle\GaufretteBundle\KnpGaufretteBundle::class => ['all' => true],
     Sylius\RefundPlugin\SyliusRefundPlugin::class => ['all' => true],
 ];
