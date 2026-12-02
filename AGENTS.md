@@ -117,7 +117,7 @@ composer validate --strict                           # composer.json sanity
 composer run analyse                                 # validate + phpstan + ecs in one go
 ```
 
-CI (`.github/workflows/build.yaml`) runs this exact sequence on PHP 8.2 and 8.3, with
+CI (`.github/workflows/build.yaml`) runs this exact sequence on PHP 8.2, 8.3, 8.4 and 8.5, with
 `memory_limit=-1` baked into the PHP setup step (`shivammathur/setup-php`'s `ini-values`) rather than a
 per-command flag.
 
@@ -175,7 +175,7 @@ per-command flag.
 
 ## Runtime/Tooling Preferences
 
-- **PHP 8.2+** (CI matrix: 8.2, 8.3). Composer package, no Node/JS toolchain, no `scripts/` wrappers.
+- **PHP 8.2+** (CI matrix: 8.2–8.5). Composer package, no Node/JS toolchain, no `scripts/` wrappers.
 - **Composer** is the only package manager; `composer.lock` is intentionally gitignored (library
   convention — Packagist/Composer resolve versions from git tags, not a lockfile or a `version` field).
 - Dependency versions are pinned narrower than usual in a few spots to avoid known breakage: e.g.
