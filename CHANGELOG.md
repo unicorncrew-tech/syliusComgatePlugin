@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/unicorncrew-tech/syliusComgatePlugin/compare/v1.1.0...v1.1.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* read the JSON body of Comgate's status webhook ([#13](https://github.com/unicorncrew-tech/syliusComgatePlugin/issues/13)) ([abf490b](https://github.com/unicorncrew-tech/syliusComgatePlugin/commit/abf490b2806319327dce8e9e7e373f4553b6a10d))
+
 ## [1.1.0](https://github.com/unicorncrew-tech/syliusComgatePlugin/compare/v1.0.3...v1.1.0) (2026-09-27)
 
 
